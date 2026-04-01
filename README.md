@@ -102,3 +102,16 @@ writing syntax for the sake of it.
 If you run these queries on your end and spot something I could 
 have done better or more efficiently, feel free to open an issue. 
 Always open to feedback.
+
+🙏 Acknowledgments
+This project uses Airbnb data sourced from Kaggle.
+
+📸 Screenshots
+
+<img width="1290" height="732" alt="Screenshot 2026-04-02 043809" src="https://github.com/user-attachments/assets/2480a71f-12d7-4cf5-9784-200e86951892" />
+<img width="1292" height="731" alt="Screenshot 2026-04-02 043828" src="https://github.com/user-attachments/assets/3493912c-19c4-4d63-83c0-c4551355efef" />
+<img width="1295" height="726" alt="Screenshot 2026-04-02 043841" src="https://github.com/user-attachments/assets/6bc749d6-8352-4764-811e-0d3767905946" />
+
+
+
+
